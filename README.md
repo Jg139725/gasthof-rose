@@ -16,3 +16,6 @@ Weitere Fotos unter `assets/img/` ablegen und im HTML per `data-img` eintragen (
 
 ## Design
 Farben und Schriften zentral oben in `style.css` (`:root`). Keine externen Fonts/Tracker → DSGVO-freundlich.
+
+## Updates & Browser-Cache
+GitHub Pages lässt Browser Dateien 10 Minuten zwischenspeichern. Nach Änderungen an `style.css` oder `script.js` deshalb in allen HTML-Dateien die Versionsnummer erhöhen (`style.css?v=…`, `script.js?v=…`).
