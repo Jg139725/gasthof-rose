@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gasthof Rose – Wirtshaus · Küche · Gastlichkeit</title>
+  <meta name="description" content="Gasthof Rose – ehrliche, regionale Küche, gemütliche Gaststube und Biergarten. Jetzt Tisch reservieren.">
+  <meta name="theme-color" content="#140d0c">
+  <meta property="og:title" content="Gasthof Rose">
+  <meta property="og:description" content="Ehrliche, regionale Küche mit Herz. Jetzt Tisch reservieren.">
+  <link rel="icon" href="assets/rose.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ NAVIGATION ============ -->
+<header class="nav" id="nav">
+  <a href="#top" class="brand" aria-label="Gasthof Rose – zur Startseite">
+    <img src="assets/rose.svg" alt="" width="34" height="34">
+    <span>Gasthof <em>Rose</em></span>
+  </a>
+  <nav class="nav-links" id="navLinks" aria-label="Hauptnavigation">
+    <a href="#haus">Das Haus</a>
+    <a href="#karte">Speisekarte</a>
+    <a href="#galerie">Galerie</a>
+    <a href="#zeiten">Öffnungszeiten</a>
+    <a href="#anfahrt">Anfahrt</a>
+    <a href="#reservieren" class="btn btn-small">Tisch reservieren</a>
+  </nav>
+  <button class="burger" id="burger" aria-label="Menü öffnen" aria-expanded="false" aria-controls="navLinks">
+    <span></span><span></span>
+  </button>
+</header>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="hero-grain" aria-hidden="true"></div>
+
+  <svg class="hero-rose" viewBox="0 0 200 260" aria-hidden="true">
+    <g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+      <path class="draw" d="M100 92c-10-2-16 6-12 14 4 9 18 9 22-1 4-11-6-22-19-21-16 1-25 17-19 31 7 16 31 19 43 6 12-14 7-37-11-44"/>
+      <path class="draw" d="M100 70c-26-6-52 12-50 40 2 30 34 46 60 34 24-11 32-40 16-60"/>
+      <path class="draw" d="M126 84c14 6 22 22 18 40-5 24-30 38-54 32"/>
+      <path class="draw" d="M62 92c-14 10-20 30-12 48 10 22 40 30 62 18"/>
+      <path class="draw" d="M50 110c-12 4-18 18-12 32 9 20 38 30 64 22 22-7 38-26 38-50 0-6-1-11-3-16"/>
+      <path class="draw" d="M100 166v84"/>
+      <path class="draw" d="M100 206c-14-2-30-12-36-28 16-2 30 8 36 22"/>
+      <path class="draw" d="M100 226c12-4 26-16 30-32-16 0-28 12-30 28"/>
+    </g>
+  </svg>
+
+  <div class="hero-inner">
+    <p class="eyebrow reveal">Wirtshaus · Küche · Gastlichkeit</p>
+    <h1 class="hero-title">
+      <span class="line"><span>Gasthof</span></span>
+      <span class="line"><span class="accent">Rose</span></span>
+    </h1>
+    <p class="hero-sub reveal">Ehrliche Küche aus der Region, frisch gezapftes Bier und eine Stube, in der man gern ein bisschen länger sitzen bleibt.</p>
+    <div class="hero-cta reveal">
+      <a href="#reservieren" class="btn">Tisch reservieren</a>
+      <a href="#karte" class="btn btn-ghost">Zur Speisekarte</a>
+    </div>
+    <div class="hero-status reveal" id="heroStatus" aria-live="polite">
+      <span class="dot"></span><span class="status-text">Öffnungszeiten werden geladen …</span>
+    </div>
+  </div>
+
+  <a href="#haus" class="scroll-hint" aria-label="Weiter nach unten"><span></span></a>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Regional</span><i>✿</i><span>Saisonal</span><i>✿</i><span>Hausgemacht</span><i>✿</i><span>Frisch gezapft</span><i>✿</i><span>Mit Herz gekocht</span><i>✿</i>
+    <span>Regional</span><i>✿</i><span>Saisonal</span><i>✿</i><span>Hausgemacht</span><i>✿</i><span>Frisch gezapft</span><i>✿</i><span>Mit Herz gekocht</span><i>✿</i>
+  </div>
+</div>
+
+<!-- ============ DAS HAUS ============ -->
+<section class="section haus" id="haus">
+  <div class="container split">
+    <div class="split-media reveal">
+      <!-- PLATZHALTER: Foto der Gaststube → assets/img/stube.jpg -->
+      <div class="photo photo-tall" data-img="assets/img/stube.jpg" data-label="Foto: Gaststube"></div>
+      <div class="photo photo-small" data-img="assets/img/wirt.jpg" data-label="Foto: Wirtsleute"></div>
+      <div class="badge-round" aria-hidden="true">
+        <svg viewBox="0 0 120 120"><defs><path id="circ" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs>
+          <text><textPath href="#circ">GASTHOF ROSE · SEIT JEHER · GASTHOF ROSE · SEIT JEHER ·</textPath></text></svg>
+        <img src="assets/rose.svg" alt="">
+      </div>
+    </div>
+    <div class="split-text">
+      <p class="eyebrow reveal">Das Haus</p>
+      <h2 class="reveal">Ein Wirtshaus,<br>wie es sein soll.</h2>
+      <!-- PLATZHALTER-TEXT: mit echter Geschichte des Hauses ersetzen -->
+      <p class="reveal">In der Rose wird noch so gekocht, wie man es von früher kennt: mit Zeit, mit guten Zutaten und mit Leuten aus der Nachbarschaft, die wissen, wo ihr Fleisch, ihr Gemüse und ihr Bier herkommen.</p>
+      <p class="reveal">Ob zum Mittagstisch, zum Feierabendbier am Stammtisch oder für die große Familienfeier: Bei uns sind alle willkommen.</p>
+      <ul class="facts reveal">
+        <li><strong>100&nbsp;%</strong><span>hausgemacht</span></li>
+        <li><strong>120</strong><span>Plätze innen</span></li>
+        <li><strong>80</strong><span>im Biergarten</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HIGHLIGHTS ============ -->
+<section class="section highlights">
+  <div class="container">
+    <div class="cards">
+      <article class="card reveal">
+        <span class="card-num">01</span>
+        <h3>Gaststube</h3>
+        <p>Holz, Kachelofen und ein Stammtisch, an dem schon Generationen gesessen haben.</p>
+      </article>
+      <article class="card reveal">
+        <span class="card-num">02</span>
+        <h3>Biergarten</h3>
+        <p>Unter alten Kastanien mit frisch gezapftem Bier und Brotzeit in der Sonne sitzen.</p>
+      </article>
+      <article class="card reveal">
+        <span class="card-num">03</span>
+        <h3>Feiern &amp; Events</h3>
+        <p>Hochzeit, Taufe, Geburtstag oder Firmenfeier: Wir richten Ihr Fest aus, von 10 bis 120 Gästen.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SPEISEKARTE ============ -->
+<section class="section karte" id="karte">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow reveal">Speisekarte</p>
+      <h2 class="reveal">Was heute auf den Tisch kommt</h2>
+      <p class="muted reveal">Auszug aus unserer Karte. Saisonale Gerichte und Tagesempfehlungen finden Sie auf der Tafel in der Stube.</p>
+    </div>
+
+    <div class="tabs reveal" role="tablist" aria-label="Kategorien der Speisekarte">
+      <button role="tab" aria-selected="true" aria-controls="tab-vor" id="t-vor">Vorspeisen</button>
+      <button role="tab" aria-selected="false" aria-controls="tab-haupt" id="t-haupt" tabindex="-1">Hauptgerichte</button>
+      <button role="tab" aria-selected="false" aria-controls="tab-des" id="t-des" tabindex="-1">Nachspeisen</button>
+      <button role="tab" aria-selected="false" aria-controls="tab-get" id="t-get" tabindex="-1">Getränke</button>
+      <span class="tab-indicator" aria-hidden="true"></span>
+    </div>
+
+    <!-- PLATZHALTER: Gerichte und Preise mit der echten Karte ersetzen -->
+    <div class="menu-panels">
+      <div class="menu-panel is-active" role="tabpanel" id="tab-vor" aria-labelledby="t-vor">
+        <div class="dish"><div><h4>Leberknödelsuppe</h4><p>kräftige Rinderbrühe, Schnittlauch</p></div><span class="price">6,50</span></div>
+        <div class="dish"><div><h4>Obazda <small>vegetarisch</small></h4><p>mit Zwiebeln, Radieserl und Brezn</p></div><span class="price">8,90</span></div>
+        <div class="dish"><div><h4>Bunter Salat der Saison</h4><p>Hausdressing, geröstete Kerne</p></div><span class="price">7,50</span></div>
+        <div class="dish"><div><h4>Hausgebeizter Saibling</h4><p>Meerrettichrahm, Rote Bete, Schwarzbrot</p></div><span class="price">12,90</span></div>
+      </div>
+      <div class="menu-panel" role="tabpanel" id="tab-haupt" aria-labelledby="t-haupt" hidden>
+        <div class="dish"><div><h4>Schweinsbraten <span class="tag">Klassiker</span></h4><p>Dunkelbiersoße, Kartoffelknödel, Krautsalat</p></div><span class="price">17,90</span></div>
+        <div class="dish"><div><h4>Wiener Schnitzel vom Kalb</h4><p>Preiselbeeren, Petersilienkartoffeln</p></div><span class="price">24,50</span></div>
+        <div class="dish"><div><h4>Rinderroulade</h4><p>nach Omas Rezept, Rotkohl, Spätzle</p></div><span class="price">21,90</span></div>
+        <div class="dish"><div><h4>Käsespätzle <small>vegetarisch</small></h4><p>Bergkäse, Röstzwiebeln, grüner Salat</p></div><span class="price">15,50</span></div>
+        <div class="dish"><div><h4>Gebratenes Forellenfilet</h4><p>Mandelbutter, Salzkartoffeln, Gurkensalat</p></div><span class="price">22,90</span></div>
+      </div>
+      <div class="menu-panel" role="tabpanel" id="tab-des" aria-labelledby="t-des" hidden>
+        <div class="dish"><div><h4>Kaiserschmarrn <span class="tag">Hausgemacht</span></h4><p>Zwetschgenröster, Puderzucker</p></div><span class="price">11,50</span></div>
+        <div class="dish"><div><h4>Apfelstrudel</h4><p>Vanillesoße oder Vanilleeis</p></div><span class="price">7,90</span></div>
+        <div class="dish"><div><h4>Rosen-Creme</h4><p>Joghurt-Rosenwasser-Creme, Beeren</p></div><span class="price">7,50</span></div>
+      </div>
+      <div class="menu-panel" role="tabpanel" id="tab-get" aria-labelledby="t-get" hidden>
+        <div class="dish"><div><h4>Helles vom Fass</h4><p>0,5 l</p></div><span class="price">4,60</span></div>
+        <div class="dish"><div><h4>Weißbier</h4><p>0,5 l</p></div><span class="price">4,80</span></div>
+        <div class="dish"><div><h4>Hausschorle</h4><p>Apfel oder Rhabarber, 0,5 l</p></div><span class="price">3,90</span></div>
+        <div class="dish"><div><h4>Glas Hauswein</h4><p>rot oder weiß, 0,2 l</p></div><span class="price">5,90</span></div>
+      </div>
+    </div>
+
+    <p class="menu-note reveal">Alle Preise in Euro inkl. MwSt. Informationen zu Allergenen erhalten Sie bei unserem Service.
+      <!-- Optional: <a href="speisekarte.pdf">Komplette Karte als PDF</a> --></p>
+  </div>
+</section>
+
+<!-- ============ GALERIE ============ -->
+<section class="section galerie" id="galerie">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow reveal">Galerie</p>
+      <h2 class="reveal">Einblicke in die Rose</h2>
+    </div>
+    <!-- PLATZHALTER: echte Fotos unter assets/img/ ablegen, dann werden sie automatisch angezeigt -->
+    <div class="gallery">
+      <div class="photo g1 reveal" data-img="assets/img/galerie-1.jpg" data-label="Schweinsbraten"></div>
+      <div class="photo g2 reveal" data-img="assets/img/galerie-2.jpg" data-label="Biergarten"></div>
+      <div class="photo g3 reveal" data-img="assets/img/galerie-3.jpg" data-label="Gaststube"></div>
+      <div class="photo g4 reveal" data-img="assets/img/galerie-4.jpg" data-label="Küche"></div>
+      <div class="photo g5 reveal" data-img="assets/img/galerie-5.jpg" data-label="Festsaal"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ÖFFNUNGSZEITEN ============ -->
+<section class="section zeiten" id="zeiten">
+  <div class="container split split-even">
+    <div>
+      <p class="eyebrow reveal">Öffnungszeiten</p>
+      <h2 class="reveal">Wann wir für Sie da sind</h2>
+      <p class="muted reveal">Warme Küche bis eine Stunde vor Schluss. An Feiertagen können die Zeiten abweichen.</p>
+      <div class="live-status reveal" id="liveStatus"><span class="dot"></span><span class="status-text"></span></div>
+    </div>
+    <!-- PLATZHALTER: echte Öffnungszeiten auch in script.js (OPENING_HOURS) eintragen -->
+    <ul class="hours reveal" id="hoursList">
+      <li data-day="1"><span>Montag</span><span>Ruhetag</span></li>
+      <li data-day="2"><span>Dienstag</span><span>Ruhetag</span></li>
+      <li data-day="3"><span>Mittwoch</span><span>11:30 – 14:00 · 17:30 – 23:00</span></li>
+      <li data-day="4"><span>Donnerstag</span><span>11:30 – 14:00 · 17:30 – 23:00</span></li>
+      <li data-day="5"><span>Freitag</span><span>11:30 – 14:00 · 17:30 – 24:00</span></li>
+      <li data-day="6"><span>Samstag</span><span>11:30 – 24:00</span></li>
+      <li data-day="0"><span>Sonntag</span><span>11:00 – 21:00</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ RESERVIERUNG ============ -->
+<section class="section reservieren" id="reservieren">
+  <div class="container">
+    <div class="res-box reveal">
+      <div class="res-intro">
+        <p class="eyebrow">Reservierung</p>
+        <h2>Ihr Platz in der Rose</h2>
+        <p>Reservieren Sie bequem online. Wir bestätigen Ihre Anfrage so schnell wie möglich per E-Mail oder Telefon.</p>
+        <p class="res-phone">Lieber telefonisch?<br><a href="tel:+490000000000">+49 (0) 0000 000000</a></p>
+      </div>
+      <!-- PLATZHALTER: E-Mail-Adresse des Gasthofs in action eintragen (formsubmit.co) -->
+      <form class="res-form" action="https://formsubmit.co/RESERVIERUNG@GASTHOF-ROSE.DE" method="POST" id="resForm">
+        <input type="hidden" name="_subject" value="Neue Tischreservierung – Website">
+        <input type="hidden" name="_next" value="danke.html">
+        <input type="hidden" name="_template" value="table">
+        <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off">
+
+        <div class="field"><label for="f-name">Name</label><input id="f-name" name="Name" required autocomplete="name"></div>
+        <div class="field"><label for="f-tel">Telefon</label><input id="f-tel" name="Telefon" type="tel" required autocomplete="tel"></div>
+        <div class="field full"><label for="f-mail">E-Mail</label><input id="f-mail" name="E-Mail" type="email" required autocomplete="email"></div>
+        <div class="field"><label for="f-date">Datum</label><input id="f-date" name="Datum" type="date" required></div>
+        <div class="field"><label for="f-time">Uhrzeit</label>
+          <select id="f-time" name="Uhrzeit" required>
+            <option value="">Bitte wählen</option>
+          </select>
+        </div>
+        <div class="field full"><label>Personen</label>
+          <div class="stepper">
+            <button type="button" data-step="-1" aria-label="Eine Person weniger">−</button>
+            <input id="f-pers" name="Personen" type="number" min="1" max="120" value="2" aria-label="Anzahl Personen">
+            <button type="button" data-step="1" aria-label="Eine Person mehr">+</button>
+          </div>
+        </div>
+        <div class="field full"><label for="f-msg">Anmerkung <span class="opt">(optional)</span></label><textarea id="f-msg" name="Anmerkung" rows="3" placeholder="z. B. Kinderstuhl, Geburtstag, Platz im Biergarten"></textarea></div>
+        <label class="consent full"><input type="checkbox" required> <span>Ich bin einverstanden, dass meine Angaben zur Bearbeitung der Reservierung verwendet werden. Mehr in der <a href="datenschutz.html">Datenschutzerklärung</a>.</span></label>
+        <button class="btn full" type="submit">Reservierung anfragen</button>
+        <p class="form-msg full" id="formMsg" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ANFAHRT ============ -->
+<section class="section anfahrt" id="anfahrt">
+  <div class="container split split-even">
+    <div>
+      <p class="eyebrow reveal">Anfahrt</p>
+      <h2 class="reveal">So finden Sie uns</h2>
+      <!-- PLATZHALTER: echte Adresse -->
+      <address class="reveal">
+        <strong>Gasthof Rose</strong><br>
+        Musterstraße 1<br>
+        00000 Musterort
+      </address>
+      <p class="muted reveal">Kostenlose Parkplätze direkt am Haus. Bushaltestelle in 2 Minuten zu Fuß.</p>
+      <div class="hero-cta reveal">
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Gasthof+Rose" target="_blank" rel="noopener">Route planen</a>
+        <a class="btn btn-ghost" href="tel:+490000000000">Anrufen</a>
+      </div>
+    </div>
+    <!-- Datenschutzfreundlich: keine eingebettete Google-Karte, die ohne Einwilligung lädt -->
+    <a class="map-card reveal" href="https://www.google.com/maps/search/?api=1&query=Gasthof+Rose" target="_blank" rel="noopener" aria-label="Standort in Google Maps öffnen">
+      <svg viewBox="0 0 400 300" aria-hidden="true">
+        <g stroke="currentColor" fill="none" opacity=".35" stroke-width="1">
+          <path d="M0 80 C120 60 200 120 400 90"/><path d="M0 200 C100 180 220 240 400 210"/>
+          <path d="M90 0 C110 120 70 200 120 300"/><path d="M280 0 C260 100 320 180 290 300"/>
+          <path d="M0 140 H400" stroke-dasharray="4 6"/>
+        </g>
+      </svg>
+      <span class="pin"><img src="assets/rose.svg" alt=""></span>
+      <span class="map-label">In Google Maps öffnen ↗</span>
+    </a>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <a href="#top" class="brand"><img src="assets/rose.svg" alt="" width="34" height="34"><span>Gasthof <em>Rose</em></span></a>
+      <p class="muted">Wirtshaus · Küche · Gastlichkeit</p>
+    </div>
+    <div>
+      <h4>Kontakt</h4>
+      <p>Musterstraße 1, 00000 Musterort<br><a href="tel:+490000000000">+49 (0) 0000 000000</a><br><a href="mailto:info@gasthof-rose.de">info@gasthof-rose.de</a></p>
+    </div>
+    <div>
+      <h4>Rechtliches</h4>
+      <p><a href="impressum.html">Impressum</a><br><a href="datenschutz.html">Datenschutz</a></p>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© <span id="year">2026</span> Gasthof Rose</span>
+    <span>Website von <a href="https://grund-web.com" target="_blank" rel="noopener">GRUND WEB</a></span>
+  </div>
+</footer>
+
+<a href="#reservieren" class="fab" aria-label="Tisch reservieren">Tisch reservieren</a>
+
+<script src="script.js"></script>
+</body>
+</html>
