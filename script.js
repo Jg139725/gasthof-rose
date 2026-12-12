@@ -14,6 +14,10 @@ const OPENING_HOURS = {
   5: [["11:30", "14:00"], ["17:30", "24:00"]],
   6: [["11:30", "24:00"]],
 };
+/* Live-Status „Jetzt geöffnet / geschlossen“ – erst auf true setzen,
+   wenn OPENING_HOURS die echten Zeiten enthält. */
+const SHOW_LIVE_STATUS = false;
+
 const DAY_NAMES = ["Sonntag", "Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag"];
 
 const $ = (s, el = document) => el.querySelector(s);
@@ -116,6 +120,10 @@ function openStatus(now = new Date()) {
   return { open: false, text: "Gerade geschlossen" };
 }
 function renderStatus() {
+  if (!SHOW_LIVE_STATUS) {
+    ["#heroStatus", "#liveStatus"].forEach((sel) => { $(sel).hidden = true; });
+    return;
+  }
   const s = openStatus();
   ["#heroStatus", "#liveStatus"].forEach((sel) => {
     const el = $(sel);

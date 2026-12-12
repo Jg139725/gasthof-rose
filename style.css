@@ -130,6 +130,7 @@ p { margin: 0 0 1em; }
 .hero-cta { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
 .hero-status { margin-top: 38px; display: inline-flex; align-items: center; gap: 10px; font-size: .88rem; opacity: .9;
   padding: 8px 16px; border: 1px solid rgba(246, 238, 227, .18); border-radius: 999px; }
+[hidden].hero-status, [hidden].live-status { display: none; }
 .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--muted); flex: none; }
 .is-open .dot { background: #5bd28a; box-shadow: 0 0 0 0 rgba(91, 210, 138, .7); animation: pulse 2s infinite; }
 .is-closed .dot { background: var(--rose-light); }
