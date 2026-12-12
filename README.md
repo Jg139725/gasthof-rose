@@ -12,8 +12,8 @@ Statische One-Page-Website: `index.html`, `style.css`, `script.js` – läuft di
 - **Impressum/Datenschutz**: mit echten Angaben vervollständigen
 
 ## Fotos
-Einfach unter `assets/img/` ablegen – sie erscheinen automatisch statt der Platzhalter:
-`stube.jpg`, `wirt.jpg`, `galerie-1.jpg` … `galerie-5.jpg` (ideal: ca. 1600 px breit, als JPG komprimiert).
+Aktuell drin: Fassade, Logo und 4 Galerie-Fotos – ausgeschnitten aus dem Facebook-Titelbild (Brauerei Gasthaus Rose, Kaufbeuren).
+Weitere Fotos unter `assets/img/` ablegen und im HTML per `data-img` eintragen (ideal: ca. 1600 px breit, als JPG komprimiert).
 
 ## Design
 Farben und Schriften zentral oben in `style.css` (`:root`). Keine externen Fonts/Tracker → DSGVO-freundlich.
