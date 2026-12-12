@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Brauerei Gasthaus Rose · Kaufbeuren – Wirtshaus am Obstmarkt</title>
   <meta name="description" content="Brauerei Gasthaus Rose am Obstmarkt in Kaufbeuren – deutsche Küche, frisch gezapftes Bier, Freisitz in der Altstadt. Jetzt Tisch reservieren.">
-  <meta name="theme-color" content="#140d0c">
+  <meta name="theme-color" content="#f3e8d3">
   <meta property="og:title" content="Brauerei Gasthaus Rose · Kaufbeuren">
   <meta property="og:description" content="Ehrliche, regionale Küche mit Herz. Jetzt Tisch reservieren.">
   <link rel="icon" href="assets/rose.svg" type="image/svg+xml">
@@ -36,39 +36,32 @@
 
 <!-- ============ HERO ============ -->
 <section class="hero">
-  <div class="hero-glow" aria-hidden="true"></div>
-  <div class="hero-grain" aria-hidden="true"></div>
-
-  <svg class="hero-rose" viewBox="0 0 200 260" aria-hidden="true">
-    <g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
-      <path class="draw" d="M100 92c-10-2-16 6-12 14 4 9 18 9 22-1 4-11-6-22-19-21-16 1-25 17-19 31 7 16 31 19 43 6 12-14 7-37-11-44"/>
-      <path class="draw" d="M100 70c-26-6-52 12-50 40 2 30 34 46 60 34 24-11 32-40 16-60"/>
-      <path class="draw" d="M126 84c14 6 22 22 18 40-5 24-30 38-54 32"/>
-      <path class="draw" d="M62 92c-14 10-20 30-12 48 10 22 40 30 62 18"/>
-      <path class="draw" d="M50 110c-12 4-18 18-12 32 9 20 38 30 64 22 22-7 38-26 38-50 0-6-1-11-3-16"/>
-      <path class="draw" d="M100 166v84"/>
-      <path class="draw" d="M100 206c-14-2-30-12-36-28 16-2 30 8 36 22"/>
-      <path class="draw" d="M100 226c12-4 26-16 30-32-16 0-28 12-30 28"/>
-    </g>
-  </svg>
-
-  <div class="hero-inner">
-    <p class="eyebrow reveal">Brauerei Gasthaus · Kaufbeuren</p>
-    <h1 class="hero-title">
-      <span class="line"><span>Gasthaus</span></span>
-      <span class="line"><span class="accent">Rose</span></span>
-    </h1>
-    <p class="hero-sub reveal">Ehrliche Küche aus der Region, frisch gezapftes Bier und eine Stube, in der man gern ein bisschen länger sitzen bleibt.</p>
-    <div class="hero-cta reveal">
-      <a href="#reservieren" class="btn">Tisch reservieren</a>
-      <a href="#karte" class="btn btn-ghost">Zur Speisekarte</a>
+  <div class="container hero-grid">
+    <div class="hero-text">
+      <p class="eyebrow reveal">Brauerei Gasthaus · Kaufbeuren</p>
+      <h1 class="hero-title">
+        <span class="line"><span>Gasthaus</span></span>
+        <span class="line"><span class="accent">Rose</span></span>
+      </h1>
+      <p class="hero-sub reveal">Deutsche Küche, frisch gezapftes Bier und ein Freisitz mitten in der Kaufbeurer Altstadt. Kommt vorbei, wir freuen uns auf euch!</p>
+      <div class="hero-cta reveal">
+        <a href="#reservieren" class="btn">Tisch reservieren</a>
+        <a href="#karte" class="btn btn-ghost">Zur Speisekarte</a>
+      </div>
+      <div class="hero-status reveal" id="heroStatus" aria-live="polite">
+        <span class="dot"></span><span class="status-text">Öffnungszeiten werden geladen …</span>
+      </div>
+      <ul class="hero-meta reveal">
+        <li><span>Adresse</span>Obstmarkt 2 · Altstadt</li>
+        <li><span>Telefon</span><a href="tel:+4983419717469">08341 9717469</a></li>
+      </ul>
     </div>
-    <div class="hero-status reveal" id="heroStatus" aria-live="polite">
-      <span class="dot"></span><span class="status-text">Öffnungszeiten werden geladen …</span>
+    <div class="hero-visual reveal">
+      <div class="photo hero-photo-main" data-img="assets/img/haus-fassade.jpg" data-label="Fassade" role="img" aria-label="Die Fassade der Rose am Obstmarkt mit Freisitz"></div>
+      <div class="photo hero-photo-sub" data-img="assets/img/galerie-bier.jpg" data-label="Bier" role="img" aria-label="Frisch gezapftes Bier im Rose-Glas"></div>
+      <img class="hero-logo" src="assets/img/logo.jpg" alt="Logo Brauerei Gasthaus Rose" width="160" height="160">
     </div>
   </div>
-
-  <a href="#haus" class="scroll-hint" aria-label="Weiter nach unten"><span></span></a>
 </section>
 
 <!-- ============ MARQUEE ============ -->
@@ -83,8 +76,8 @@
 <section class="section haus" id="haus">
   <div class="container split">
     <div class="split-media reveal">
-      <div class="photo photo-tall" data-img="assets/img/haus-fassade.jpg" data-label="Foto: Fassade" role="img" aria-label="Die Fassade der Rose mit Freisitz"></div>
-      <div class="photo photo-small photo-logo" data-img="assets/img/logo.jpg" data-label="Logo" role="img" aria-label="Logo Brauerei Gasthaus Rose"></div>
+      <div class="photo photo-tall" data-img="assets/img/galerie-wurstsalat.jpg" data-label="Wurstsalat" role="img" aria-label="Wurstsalat mit Käse"></div>
+      <div class="photo photo-small" data-img="assets/img/galerie-theke.jpg" data-label="Theke" role="img" aria-label="Theke mit Besteckkrügen und Brezn"></div>
       <div class="badge-round" aria-hidden="true">
         <svg viewBox="0 0 120 120"><defs><path id="circ" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs>
           <text><textPath href="#circ">BRAUEREI GASTHAUS ROSE · KAUFBEUREN · OBSTMARKT ·</textPath></text></svg>
@@ -188,7 +181,7 @@
     </div>
     <!-- Fotos aus dem Facebook-Titelbild; weitere Fotos unter assets/img/ ablegen und hier ergänzen -->
     <div class="gallery">
-      <div class="photo g1 reveal" data-img="assets/img/galerie-wurstsalat.jpg" data-label="Wurstsalat" role="img" aria-label="Wurstsalat mit Käse"></div>
+      <div class="photo g1 reveal" data-img="assets/img/haus-fassade.jpg" data-label="Fassade" role="img" aria-label="Die Fassade am Obstmarkt"></div>
       <div class="photo g2 reveal" data-img="assets/img/galerie-theke.jpg" data-label="Theke" role="img" aria-label="Theke mit Besteckkrügen und Brezn"></div>
       <div class="photo g3 reveal" data-img="assets/img/galerie-teller.jpg" data-label="Hauptgericht" role="img" aria-label="Angerichteter Teller mit Salat"></div>
       <div class="photo g4 reveal" data-img="assets/img/galerie-bier.jpg" data-label="Frisch gezapft" role="img" aria-label="Frisch gezapftes Bier im Rose-Glas"></div>
