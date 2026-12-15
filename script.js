@@ -17,7 +17,7 @@ const OPENING_HOURS = {
 /* Warme Küche durchgehend – daraus werden die Reservierungszeiten erzeugt. */
 const KITCHEN = { from: "11:30", to: "20:00" };
 /* Reservierungen gehen per WhatsApp an diese Nummer (internationales Format, ohne + und 0). */
-const WHATSAPP_NUMBER = "4983419717469";
+const WHATSAPP_NUMBER = "4917611197000";
 /* Live-Status „Jetzt geöffnet / geschlossen“ */
 const SHOW_LIVE_STATUS = true;
 
@@ -88,6 +88,9 @@ function selectTab(tab) {
     panel.classList.toggle("is-active", on);
   });
   moveIndicator(tab);
+  // Reiterleiste (mobil scrollbar) so verschieben, dass der gewählte Reiter sichtbar ist
+  const bar = tab.parentElement;
+  bar.scrollTo({ left: tab.offsetLeft - (bar.clientWidth - tab.offsetWidth) / 2, behavior: "smooth" });
 }
 tabs.forEach((tab, i) => {
   tab.addEventListener("click", () => selectTab(tab));
@@ -204,5 +207,12 @@ $("#resForm").addEventListener("submit", (e) => {
   msgEl.textContent = "WhatsApp wird geöffnet … Bitte die Nachricht dort noch absenden.";
   window.open(url, "_blank", "noopener");
 });
+
+/* ---------- Mittagstisch: heutigen Tag markieren ---------- */
+const todayLunch = $(`[data-lunch-day="${new Date().getDay()}"]`);
+if (todayLunch) {
+  todayLunch.classList.add("today");
+  todayLunch.insertAdjacentHTML("beforeend", ' <span class="today-badge">Heute</span>');
+}
 
 $("#year").textContent = new Date().getFullYear();

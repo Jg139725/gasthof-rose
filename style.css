@@ -207,7 +207,12 @@ address a { text-decoration: none; color: var(--rose); }
 .dish p { margin: 0; color: var(--muted); font-size: .95rem; }
 .tag { font-family: var(--sans); font-size: .65rem; letter-spacing: .12em; text-transform: uppercase; background: var(--rose); color: #fff; padding: 3px 9px; border-radius: 999px; vertical-align: middle; margin-left: 6px; }
 .price { font-family: var(--serif); font-size: 1.3rem; color: var(--rose); white-space: nowrap; }
-.price::after { content: " €"; font-size: .8em; }
+.price small { font-family: var(--sans); font-size: .72rem; color: var(--muted); margin-left: 8px; }
+.menu-sub { grid-column: 1 / -1; font-size: 1.5rem; margin: 34px 0 0; padding-bottom: 8px; border-bottom: 2px solid var(--rose); display: flex; align-items: center; gap: 12px; }
+.menu-panel > .menu-sub:first-child, .menu-intro + .menu-sub { margin-top: 0; }
+.menu-sub .today-badge { font-family: var(--sans); font-size: .65rem; letter-spacing: .14em; text-transform: uppercase; background: var(--rose); color: #fff; padding: 4px 10px; border-radius: 999px; }
+.menu-sub.today { color: var(--rose); }
+.menu-intro { grid-column: 1 / -1; margin: 0 0 10px; font-weight: 600; }
 .menu-note { margin-top: 36px; font-size: .88rem; color: var(--muted); }
 
 /* ---------- Galerie ---------- */
@@ -342,6 +347,8 @@ address { font-style: normal; font-family: var(--serif); font-size: 1.5rem; line
   .badge-round img { width: 40px; }
   .badge-round svg { transform-origin: center; }
   .dish h4 { font-size: 1.15rem; }
+  .price { display: flex; flex-direction: column; align-items: flex-end; font-size: 1.15rem; }
+  .price .sz { white-space: nowrap; }
   .hours li { flex-direction: column; gap: 2px; }
   .hours li span:last-child { text-align: left; }
   .facts { gap: 26px; }

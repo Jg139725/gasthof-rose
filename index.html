@@ -9,7 +9,7 @@
   <meta property="og:title" content="Brauerei Gasthaus Rose · Kaufbeuren">
   <meta property="og:description" content="Ehrliche, regionale Küche mit Herz. Jetzt Tisch reservieren.">
   <link rel="icon" href="assets/rose.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=20261215a">
+  <link rel="stylesheet" href="style.css?v=20261215d">
 </head>
 <body>
 
@@ -81,7 +81,7 @@
       <div class="photo photo-small" data-img="assets/img/galerie-theke.jpg" data-label="Theke" role="img" aria-label="Theke mit Besteckkrügen und Brezn"></div>
       <div class="badge-round" aria-hidden="true">
         <svg viewBox="0 0 120 120"><defs><path id="circ" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs>
-          <text><textPath href="#circ">BRAUEREI GASTHAUS ROSE · KAUFBEUREN · OBSTMARKT ·</textPath></text></svg>
+          <text><textPath href="#circ">BRAUEREI GASTHAUS ROSE · SEIT 1630 · KAUFBEUREN ·</textPath></text></svg>
         <img src="assets/rose.svg" alt="">
       </div>
     </div>
@@ -89,6 +89,7 @@
       <p class="eyebrow reveal">Das Haus</p>
       <h2 class="reveal">Ein Wirtshaus,<br>wie es sein soll.</h2>
       <p class="reveal">Mitten im Herzen der historischen Altstadt von Kaufbeuren, direkt neben dem Crescentiakloster, finden Sie die Rose: ein traditionell eingerichtetes Wirtshaus mit deutscher Küche und frisch gezapftem Bier.</p>
+      <p class="reveal">Bereits 1630 braute Michael Kögel in der alten Reichsstadt Kaufbeuren sein erstes Bier, seitdem ruht die Brauereigerechtigkeit auf der Rose. Nach einer umfangreichen Sanierung wurde das Brauerei-Gasthaus im Februar 2013 neu eröffnet: traditionell und doch modern.</p>
       <p class="reveal">Von Montag bis Samstag gibt es durchgehend warme Küche. Ob zum Mittagessen, zum Feierabendbier oder für die große Familienfeier: Bei uns sind alle willkommen.</p>
       <ul class="facts reveal">
         <li><strong>100</strong><span>Plätze innen</span></li>
@@ -128,42 +129,98 @@
     <div class="section-head">
       <p class="eyebrow reveal">Speisekarte</p>
       <h2 class="reveal">Was heute auf den Tisch kommt</h2>
-      <p class="muted reveal">Auszug aus unserer Karte. Saisonale Gerichte und Tagesempfehlungen finden Sie auf der Tafel in der Stube.</p>
+      <p class="muted reveal">Deutsche und bayerische Küche, dazu Bier vom Fass. Unter der Woche gibt es mittags unser Mittagsangebot für 10,80 €.</p>
     </div>
 
     <div class="tabs reveal" role="tablist" aria-label="Kategorien der Speisekarte">
-      <button role="tab" aria-selected="true" aria-controls="tab-vor" id="t-vor">Vorspeisen</button>
+      <button role="tab" aria-selected="true" aria-controls="tab-mittag" id="t-mittag">Mittagstisch</button>
+      <button role="tab" aria-selected="false" aria-controls="tab-vor" id="t-vor" tabindex="-1">Vorspeisen</button>
       <button role="tab" aria-selected="false" aria-controls="tab-haupt" id="t-haupt" tabindex="-1">Hauptgerichte</button>
       <button role="tab" aria-selected="false" aria-controls="tab-des" id="t-des" tabindex="-1">Nachspeisen</button>
+      <button role="tab" aria-selected="false" aria-controls="tab-kinder" id="t-kinder" tabindex="-1">Für Kinder</button>
       <button role="tab" aria-selected="false" aria-controls="tab-get" id="t-get" tabindex="-1">Getränke</button>
       <span class="tab-indicator" aria-hidden="true"></span>
     </div>
 
-    <!-- PLATZHALTER: Gerichte und Preise mit der echten Karte ersetzen -->
     <div class="menu-panels">
-      <div class="menu-panel is-active" role="tabpanel" id="tab-vor" aria-labelledby="t-vor">
-        <div class="dish"><div><h4>Leberknödelsuppe</h4><p>kräftige Rinderbrühe, Schnittlauch</p></div><span class="price">6,50</span></div>
-        <div class="dish"><div><h4>Obazda <small>vegetarisch</small></h4><p>mit Zwiebeln, Radieserl und Brezn</p></div><span class="price">8,90</span></div>
-        <div class="dish"><div><h4>Bunter Salat der Saison</h4><p>Joghurtdressing, geröstete Kerne</p></div><span class="price">7,50</span></div>
-        <div class="dish"><div><h4>Geräucherter Saibling</h4><p>Meerrettichrahm, Rote Bete, Schwarzbrot</p></div><span class="price">12,90</span></div>
+      <div class="menu-panel is-active" role="tabpanel" id="tab-mittag" aria-labelledby="t-mittag">
+        <p class="menu-intro">Montag bis Freitag von 11:30 bis 14:30 Uhr, jedes Gericht 10,80 €.</p>
+        <h3 class="menu-sub" data-lunch-day="1">Montag</h3>
+        <div class="dish"><div><h4>Schinkennudeln</h4><p>mit einem grünen Salat</p></div><span class="price">10,80&nbsp;€</span></div>
+        <div class="dish"><div><h4>Schweinsbratwürstchen</h4><p>mit Sauerkraut und Salzkartoffeln</p></div><span class="price">10,80&nbsp;€</span></div>
+        <h3 class="menu-sub" data-lunch-day="2">Dienstag</h3>
+        <div class="dish"><div><h4>Schweinesteak mit Pommes</h4></div><span class="price">10,80&nbsp;€</span></div>
+        <div class="dish"><div><h4>Krautkrapfen</h4></div><span class="price">10,80&nbsp;€</span></div>
+        <h3 class="menu-sub" data-lunch-day="3">Mittwoch</h3>
+        <div class="dish"><div><h4>Schnitzel paniert mit Pommes</h4></div><span class="price">10,80&nbsp;€</span></div>
+        <div class="dish"><div><h4>Leberkäse mit Spiegelei</h4><p>und Kartoffelsalat</p></div><span class="price">10,80&nbsp;€</span></div>
+        <h3 class="menu-sub" data-lunch-day="4">Donnerstag</h3>
+        <div class="dish"><div><h4>Geschnetzeltes mit Spätzle</h4></div><span class="price">10,80&nbsp;€</span></div>
+        <div class="dish"><div><h4>Fleischpflanzerl mit Kartoffelpüree</h4></div><span class="price">10,80&nbsp;€</span></div>
+        <h3 class="menu-sub" data-lunch-day="5">Freitag</h3>
+        <div class="dish"><div><h4>Kässpätzle</h4><p>mit einem grünen Salat</p></div><span class="price">10,80&nbsp;€</span></div>
+        <div class="dish"><div><h4>Tilapia mit Kartoffelsalat</h4></div><span class="price">10,80&nbsp;€</span></div>
+      </div>
+      <div class="menu-panel" role="tabpanel" id="tab-vor" aria-labelledby="t-vor" hidden>
+        <div class="dish"><div><h4>Brätstrudelsuppe</h4></div><span class="price">6,50&nbsp;€</span></div>
+        <div class="dish"><div><h4>Leberknödelsuppe</h4></div><span class="price">6,50&nbsp;€</span></div>
+        <div class="dish"><div><h4>Kleiner gemischter Salat</h4></div><span class="price">5,50&nbsp;€</span></div>
       </div>
       <div class="menu-panel" role="tabpanel" id="tab-haupt" aria-labelledby="t-haupt" hidden>
-        <div class="dish"><div><h4>Schweinsbraten <span class="tag">Klassiker</span></h4><p>Dunkelbiersoße, Kartoffelknödel, Krautsalat</p></div><span class="price">17,90</span></div>
-        <div class="dish"><div><h4>Wiener Schnitzel vom Kalb</h4><p>Preiselbeeren, Petersilienkartoffeln</p></div><span class="price">24,50</span></div>
-        <div class="dish"><div><h4>Rinderroulade</h4><p>nach Omas Rezept, Rotkohl, Spätzle</p></div><span class="price">21,90</span></div>
-        <div class="dish"><div><h4>Käsespätzle <small>vegetarisch</small></h4><p>Bergkäse, Röstzwiebeln, grüner Salat</p></div><span class="price">15,50</span></div>
-        <div class="dish"><div><h4>Gebratenes Forellenfilet</h4><p>Mandelbutter, Salzkartoffeln, Gurkensalat</p></div><span class="price">22,90</span></div>
+        <div class="dish"><div><h4>Fitness-Salat</h4><p>gemischte Salatplatte mit gebratenen Putenstreifen</p></div><span class="price">16,80&nbsp;€</span></div>
+        <div class="dish"><div><h4>„Kunz von der Rose“-Salat</h4><p>gemischte Salatplatte mit Garnelen-Spießen und Cocktail-Dip</p></div><span class="price">18,80&nbsp;€</span></div>
+        <div class="dish"><div><h4>1 Paar original bayrische Weißwürste</h4><p>mit süßem Senf und Breze</p></div><span class="price">9,80&nbsp;€</span></div>
+        <div class="dish"><div><h4>Allgäuer Kässpatzen</h4><p>mit geschmolzenem Käse und Röstzwiebeln, dazu ein kleiner grüner Blattsalat</p></div><span class="price">15,80&nbsp;€</span></div>
+        <div class="dish"><div><h4>Schupfnudeln</h4><p>mit Sauerkraut und krossem Speck, dazu ein kleiner grüner Blattsalat</p></div><span class="price">13,80&nbsp;€</span></div>
+        <div class="dish"><div><h4>Currywurst mit Pommes Frites</h4></div><span class="price">11,80&nbsp;€</span></div>
+        <div class="dish"><div><h4>Schnitzel Wiener Art mit Pommes Frites</h4><p>vom Schwein mit knuspriger Panade</p></div><span class="price">16,80&nbsp;€</span></div>
+        <div class="dish"><div><h4>Jägerschnitzel mit Spätzle</h4><p>Natur-Schnitzel vom Schwein mit Champignon-Sauce</p></div><span class="price">17,80&nbsp;€</span></div>
+        <div class="dish"><div><h4>Cordon Bleu mit Pommes Frites</h4><p>gefülltes Schweineschnitzel mit Emmentaler und Speck</p></div><span class="price">18,80&nbsp;€</span></div>
+        <div class="dish"><div><h4>Kaufbeurer Schlemmerschnitzel mit Spätzle <span class="tag">Klassiker</span></h4><p>gefülltes Schweineschnitzel natur mit Romadur und Speck in Champignon-Rahmsoße</p></div><span class="price">17,80&nbsp;€</span></div>
+        <div class="dish"><div><h4>Schweinebraten <span class="tag">Klassiker</span></h4><p>mit Blaukraut und Kartoffelknödel in Kellerbiersauce</p></div><span class="price">18,80&nbsp;€</span></div>
+        <div class="dish"><div><h4>Wellness-Steak</h4><p>Steak mit Kräuterbutter an einem gemischten Salatbouquet</p></div><span class="price">23,80&nbsp;€</span></div>
+        <div class="dish"><div><h4>Pfeffer-Steak</h4><p>Steak mit einer aromatischen Pfeffersauce und Kroketten</p></div><span class="price">25,80&nbsp;€</span></div>
+        <div class="dish"><div><h4>Zwiebelrostbraten</h4><p>Steak mit Zwiebelsauce, knusprigen Röstzwiebeln und würzigen Kässpatzen</p></div><span class="price">26,80&nbsp;€</span></div>
+        <div class="dish"><div><h4>Gebratener Lachs</h4><p>mit mediterranem Gemüse</p></div><span class="price">21,50&nbsp;€</span></div>
       </div>
       <div class="menu-panel" role="tabpanel" id="tab-des" aria-labelledby="t-des" hidden>
-        <div class="dish"><div><h4>Kaiserschmarrn</h4><p>Zwetschgenröster, Puderzucker</p></div><span class="price">11,50</span></div>
-        <div class="dish"><div><h4>Apfelstrudel</h4><p>Vanillesoße oder Vanilleeis</p></div><span class="price">7,90</span></div>
-        <div class="dish"><div><h4>Rosen-Creme</h4><p>Joghurt-Rosenwasser-Creme, Beeren</p></div><span class="price">7,50</span></div>
+        <div class="dish"><div><h4>Apfelküchle</h4><p>mit Vanilleeis</p></div><span class="price">7,80&nbsp;€</span></div>
+        <div class="dish"><div><h4>Apfelstrudel</h4><p>mit Vanilleeis</p></div><span class="price">7,80&nbsp;€</span></div>
+        <div class="dish"><div><h4>Kaiserschmarrn</h4></div><span class="price">11,80&nbsp;€</span></div>
+      </div>
+      <div class="menu-panel" role="tabpanel" id="tab-kinder" aria-labelledby="t-kinder" hidden>
+        <div class="dish"><div><h4>Robin Hood</h4><p>Schnitzel Wiener Art mit Pommes</p></div><span class="price">9,80&nbsp;€</span></div>
+        <div class="dish"><div><h4>Chicken Nuggets</h4><p>mit Pommes</p></div><span class="price">9,80&nbsp;€</span></div>
+        <div class="dish"><div><h4>Piratenspieß</h4><p>Fischstäbchen mit Pommes</p></div><span class="price">9,80&nbsp;€</span></div>
+        <div class="dish"><div><h4>Spätzle mit Soße</h4></div><span class="price">5,80&nbsp;€</span></div>
+        <div class="dish"><div><h4>Kinderpommes</h4></div><span class="price">5,50&nbsp;€</span></div>
       </div>
       <div class="menu-panel" role="tabpanel" id="tab-get" aria-labelledby="t-get" hidden>
-        <div class="dish"><div><h4>Helles vom Fass</h4><p>0,5 l</p></div><span class="price">4,60</span></div>
-        <div class="dish"><div><h4>Weißbier</h4><p>0,5 l</p></div><span class="price">4,80</span></div>
-        <div class="dish"><div><h4>Saftschorle</h4><p>Apfel oder Rhabarber, 0,5 l</p></div><span class="price">3,90</span></div>
-        <div class="dish"><div><h4>Glas Hauswein</h4><p>rot oder weiß, 0,2 l</p></div><span class="price">5,90</span></div>
+        <h3 class="menu-sub">Bierspezialitäten</h3>
+        <div class="dish"><div><h4>Büble Bayrisch Hell</h4><p>Helles vom Fass</p></div><span class="price"><span class="sz"><small>0,3 l</small>&nbsp;3,50&nbsp;€</span> <span class="sz"><small>0,5 l</small>&nbsp;4,60&nbsp;€</span></span></div>
+        <div class="dish"><div><h4>Büble Edelweissbier</h4><p>Hefeweizen vom Fass</p></div><span class="price"><span class="sz"><small>0,3 l</small>&nbsp;3,50&nbsp;€</span> <span class="sz"><small>0,5 l</small>&nbsp;4,60&nbsp;€</span></span></div>
+        <div class="dish"><div><h4>Oberdorfer Helles</h4><p>Helles vom Fass oder aus der Flasche</p></div><span class="price"><span class="sz"><small>0,3 l</small>&nbsp;3,50&nbsp;€</span> <span class="sz"><small>0,5 l</small>&nbsp;4,60&nbsp;€</span></span></div>
+        <div class="dish"><div><h4>Alt Kemptner Weisse</h4><p>dunkles Weizen</p></div><span class="price"><span class="sz"><small>0,5 l</small>&nbsp;4,60&nbsp;€</span></span></div>
+        <div class="dish"><div><h4>Falkenstein Dunkles</h4></div><span class="price"><span class="sz"><small>0,3 l</small>&nbsp;3,50&nbsp;€</span> <span class="sz"><small>0,5 l</small>&nbsp;4,60&nbsp;€</span></span></div>
+        <div class="dish"><div><h4>Teutsch Pils</h4><p>Pils</p></div><span class="price"><span class="sz"><small>0,33 l</small>&nbsp;3,80&nbsp;€</span></span></div>
+        <div class="dish"><div><h4>Büble Bayrisch Hell alkoholfrei</h4><p>Helles alkoholfrei</p></div><span class="price"><span class="sz"><small>0,3 l</small>&nbsp;3,50&nbsp;€</span> <span class="sz"><small>0,5 l</small>&nbsp;4,60&nbsp;€</span></span></div>
+        <div class="dish"><div><h4>Büble Edelweissbier alkoholfrei</h4><p>alkoholfreies Weizen</p></div><span class="price"><span class="sz"><small>0,3 l</small>&nbsp;3,50&nbsp;€</span> <span class="sz"><small>0,5 l</small>&nbsp;4,60&nbsp;€</span></span></div>
+        <div class="dish"><div><h4>Radler</h4></div><span class="price"><span class="sz"><small>0,3 l</small>&nbsp;3,50&nbsp;€</span> <span class="sz"><small>0,5 l</small>&nbsp;4,60&nbsp;€</span></span></div>
+        <div class="dish"><div><h4>Ruß</h4></div><span class="price"><span class="sz"><small>0,5 l</small>&nbsp;4,60&nbsp;€</span></span></div>
+        <div class="dish"><div><h4>Weinschorle weiß/rot</h4></div><span class="price"><span class="sz"><small>klein</small>&nbsp;3,50&nbsp;€</span> <span class="sz"><small>groß</small>&nbsp;4,60&nbsp;€</span></span></div>
+        <h3 class="menu-sub">Wasser &amp; Limonaden</h3>
+        <div class="dish"><div><h4>Tafelwasser</h4></div><span class="price"><span class="sz"><small>0,3 l</small>&nbsp;3,00&nbsp;€</span> <span class="sz"><small>0,5 l</small>&nbsp;4,00&nbsp;€</span></span></div>
+        <div class="dish"><div><h4>Zitronen- oder Orangenlimonade</h4></div><span class="price"><span class="sz"><small>0,3 l</small>&nbsp;3,50&nbsp;€</span> <span class="sz"><small>0,5 l</small>&nbsp;4,60&nbsp;€</span></span></div>
+        <div class="dish"><div><h4>Almdudler</h4></div><span class="price"><span class="sz"><small>0,3 l</small>&nbsp;3,50&nbsp;€</span></span></div>
+        <div class="dish"><div><h4>Cola Mix</h4></div><span class="price"><span class="sz"><small>0,3 l</small>&nbsp;3,50&nbsp;€</span> <span class="sz"><small>0,5 l</small>&nbsp;4,60&nbsp;€</span></span></div>
+        <div class="dish"><div><h4>Coca-Cola</h4></div><span class="price"><span class="sz"><small>0,3 l</small>&nbsp;3,50&nbsp;€</span> <span class="sz"><small>0,5 l</small>&nbsp;4,60&nbsp;€</span></span></div>
+        <div class="dish"><div><h4>Coca-Cola Light</h4></div><span class="price"><span class="sz"><small>0,33 l</small>&nbsp;3,80&nbsp;€</span></span></div>
+        <div class="dish"><div><h4>Eistee</h4><p>Pfirsich oder Zitrone</p></div><span class="price"><span class="sz"><small>0,25 l</small>&nbsp;3,50&nbsp;€</span></span></div>
+        <h3 class="menu-sub">Säfte &amp; Nektar</h3>
+        <div class="dish"><div><h4>Saft oder Nektar</h4><p>Apfel, Orange, Mango, Kirsche, Rhabarber, Johannisbeer oder Traube</p></div><span class="price"><span class="sz"><small>0,3 l</small>&nbsp;3,50&nbsp;€</span> <span class="sz"><small>0,5 l</small>&nbsp;4,60&nbsp;€</span></span></div>
+        <div class="dish"><div><h4>Als Schorle</h4></div><span class="price"><span class="sz"><small>0,3 l</small>&nbsp;3,50&nbsp;€</span> <span class="sz"><small>0,5 l</small>&nbsp;4,60&nbsp;€</span></span></div>
+        <h3 class="menu-sub">Schnäpse</h3>
+        <div class="dish"><div><h4>Obstler, Williams, Marille, Ramazzotti, Jägermeister</h4></div><span class="price"><span class="sz"><small>2 cl</small>&nbsp;3,50&nbsp;€</span></span></div>
       </div>
     </div>
 
@@ -310,6 +367,6 @@
 
 <a href="#reservieren" class="fab" aria-label="Tisch reservieren">Tisch reservieren</a>
 
-<script src="script.js?v=20261215a"></script>
+<script src="script.js?v=20261215d"></script>
 </body>
 </html>

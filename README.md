@@ -6,13 +6,13 @@ Statische One-Page-Website: `index.html`, `style.css`, `script.js` – läuft au
 ## Stand (Termin mit Inhaber, Dez. 2026)
 - Öffnungszeiten: Mo–Sa 11–20 Uhr, warme Küche durchgehend 11:30–20 Uhr, Sonntag Ruhetag
 - Telefon: 08341 97 17 469 · Kartenzahlung möglich · 100 Plätze innen, 100 außen
-- Reservierung per WhatsApp (öffnet WhatsApp mit vorbereiteter Nachricht)
+- Reservierung per WhatsApp an +49 176 11197000 (öffnet WhatsApp mit vorbereiteter Nachricht)
+- Speisekarte, Mittagsangebot (Mo–Fr 11:30–14:30) und Kinderkarte aus den PDFs des Inhabers übernommen
 - Inhaber: Antonio Ringo Pisanu · Steuernummer 125/258/60920
 
 ## Noch offen
 - **E-Mail-Adresse** fürs Impressum (Pflichtangabe)
-- **WhatsApp-Nummer** bestätigen – aktuell `4983419717469` (= 08341 97 17 469) in `script.js` → `WHATSAPP_NUMBER`
-- **Speisekarte**: Gerichte/Preise in `index.html` (Abschnitt `#karte`) sind noch Beispiele
+- WhatsApp für Reservierungen: +49 176 11197000 (`script.js` → `WHATSAPP_NUMBER`)
 
 ## Öffnungszeiten ändern
 In `index.html` (Liste `#hoursList`) **und** in `script.js` (`OPENING_HOURS`, `KITCHEN`) anpassen.
