@@ -128,7 +128,13 @@ p { margin: 0 0 1em; }
 .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--muted); flex: none; }
 .is-open .dot { background: #3f9a5e; box-shadow: 0 0 0 0 rgba(63, 154, 94, .7); animation: pulse 2s infinite; }
 .is-closed .dot { background: var(--rose-light); }
-[hidden].hero-status, [hidden].live-status { display: none; }
+[hidden].hero-status, [hidden].pills { list-style: none; padding: 0; margin: 18px 0 8px; display: flex; flex-wrap: wrap; gap: 10px; }
+.pills li { font-size: .85rem; font-weight: 600; padding: 8px 14px; border-radius: 999px; background: var(--cream); border: 1px solid rgba(42, 29, 21, .12); }
+.pills li::before { content: "✓ "; color: var(--rose); }
+.btn-whatsapp { background: #1f9e55; border-color: #1f9e55; }
+.btn-whatsapp:hover { background: #22b35f; box-shadow: 0 12px 30px -10px rgba(31, 158, 85, .7); }
+address a { text-decoration: none; color: var(--rose); }
+.live-status { display: none; }
 @keyframes pulse { 70% { box-shadow: 0 0 0 10px rgba(63, 154, 94, 0); } 100% { box-shadow: 0 0 0 0 rgba(63, 154, 94, 0); } }
 
 /* ---------- Marquee ---------- */
@@ -219,6 +225,12 @@ p { margin: 0 0 1em; }
 .hours li span:last-child { color: var(--muted); text-align: right; }
 .hours li.today { background: var(--ink); color: var(--cream); border-color: transparent; }
 .hours li.today span:last-child { color: var(--gold); }
+.pills { list-style: none; padding: 0; margin: 18px 0 8px; display: flex; flex-wrap: wrap; gap: 10px; }
+.pills li { font-size: .85rem; font-weight: 600; padding: 8px 14px; border-radius: 999px; background: var(--cream); border: 1px solid rgba(42, 29, 21, .12); }
+.pills li::before { content: "✓ "; color: var(--rose); }
+.btn-whatsapp { background: #1f9e55; border-color: #1f9e55; }
+.btn-whatsapp:hover { background: #22b35f; box-shadow: 0 12px 30px -10px rgba(31, 158, 85, .7); }
+address a { text-decoration: none; color: var(--rose); }
 .live-status { display: inline-flex; align-items: center; gap: 10px; margin-top: 12px; font-weight: 600; }
 
 /* ---------- Reservierung ---------- */

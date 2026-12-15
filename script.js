@@ -2,21 +2,24 @@
    Gasthof Rose – Script
    ========================================================= */
 
-/* PLATZHALTER: echte Öffnungszeiten eintragen.
+/* Öffnungszeiten (lt. Inhaber, Dez. 2026): Mo–Sa 11–20 Uhr, Sonntag Ruhetag.
    Schlüssel = Wochentag (0 = Sonntag … 6 = Samstag), Werte = [von, bis] im Format "HH:MM".
-   "24:00" = Mitternacht. Leeres Array = Ruhetag. */
+   Leeres Array = Ruhetag. */
 const OPENING_HOURS = {
-  0: [["11:00", "21:00"]],
-  1: [],
-  2: [],
-  3: [["11:30", "14:00"], ["17:30", "23:00"]],
-  4: [["11:30", "14:00"], ["17:30", "23:00"]],
-  5: [["11:30", "14:00"], ["17:30", "24:00"]],
-  6: [["11:30", "24:00"]],
+  0: [],
+  1: [["11:00", "20:00"]],
+  2: [["11:00", "20:00"]],
+  3: [["11:00", "20:00"]],
+  4: [["11:00", "20:00"]],
+  5: [["11:00", "20:00"]],
+  6: [["11:00", "20:00"]],
 };
-/* Live-Status „Jetzt geöffnet / geschlossen“ – erst auf true setzen,
-   wenn OPENING_HOURS die echten Zeiten enthält. */
-const SHOW_LIVE_STATUS = false;
+/* Warme Küche durchgehend – daraus werden die Reservierungszeiten erzeugt. */
+const KITCHEN = { from: "11:30", to: "20:00" };
+/* Reservierungen gehen per WhatsApp an diese Nummer (internationales Format, ohne + und 0). */
+const WHATSAPP_NUMBER = "4983419717469";
+/* Live-Status „Jetzt geöffnet / geschlossen“ */
+const SHOW_LIVE_STATUS = true;
 
 const DAY_NAMES = ["Sonntag", "Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag"];
 
@@ -151,22 +154,19 @@ function fillTimes() {
     return;
   }
   const d = new Date(dateInput.value + "T12:00");
-  const slots = OPENING_HOURS[d.getDay()];
-  if (!slots.length) {
+  if (!OPENING_HOURS[d.getDay()].length) {
     timeSelect.add(new Option(`${DAY_NAMES[d.getDay()]} ist Ruhetag`, ""));
     return;
   }
   timeSelect.add(new Option("Bitte wählen", ""));
   const isToday = dateInput.value === iso(new Date());
   const nowMins = new Date().getHours() * 60 + new Date().getMinutes();
-  slots.forEach(([from, to]) => {
-    // letzte Reservierung 1 Stunde vor Schluss (warme Küche)
-    for (let m = toMin(from); m <= toMin(to) - 60; m += 30) {
-      if (isToday && m <= nowMins + 30) continue;
-      const t = `${String(Math.floor(m / 60)).padStart(2, "0")}:${String(m % 60).padStart(2, "0")}`;
-      timeSelect.add(new Option(`${t} Uhr`, t));
-    }
-  });
+  // Reservierungen während der warmen Küche, letzte 30 Min. vor Küchenschluss
+  for (let m = toMin(KITCHEN.from); m <= toMin(KITCHEN.to) - 30; m += 30) {
+    if (isToday && m <= nowMins + 30) continue;
+    const t = `${String(Math.floor(m / 60)).padStart(2, "0")}:${String(m % 60).padStart(2, "0")}`;
+    timeSelect.add(new Option(`${t} Uhr`, t));
+  }
   if (timeSelect.options.length === 1) timeSelect.options[0].text = "Heute keine Zeiten mehr frei";
   if ([...timeSelect.options].some((o) => o.value === prev)) timeSelect.value = prev;
 }
@@ -175,19 +175,34 @@ fillTimes();
 
 const pers = $("#f-pers");
 $$(".stepper button").forEach((b) => b.addEventListener("click", () => {
-  pers.value = Math.min(120, Math.max(1, (Number(pers.value) || 1) + Number(b.dataset.step)));
+  pers.value = Math.min(100, Math.max(1, (Number(pers.value) || 1) + Number(b.dataset.step)));
 }));
 
 $("#resForm").addEventListener("submit", (e) => {
+  e.preventDefault();
   const form = e.currentTarget;
-  if (form.action.includes("RESERVIERUNG@GASTHOF-ROSE.DE")) {
-    e.preventDefault();
-    $("#formMsg").textContent = "Demo-Modus: Das Formular wird aktiv, sobald die E-Mail-Adresse des Gasthofs eingetragen ist.";
+  const msgEl = $("#formMsg");
+  if (!form.checkValidity()) {
+    const firstInvalid = form.querySelector(":invalid");
+    msgEl.textContent = "Bitte füllen Sie Name, Datum und Uhrzeit aus und bestätigen Sie den Hinweis.";
+    firstInvalid?.focus();
     return;
   }
-  if (Number(pers.value) > 12) {
-    $("#formMsg").textContent = "Für Gruppen ab 13 Personen melden wir uns persönlich bei Ihnen.";
-  }
+  const d = new Date(dateInput.value + "T12:00");
+  const datum = d.toLocaleDateString("de-DE", { weekday: "long", day: "2-digit", month: "2-digit", year: "numeric" });
+  const lines = [
+    "Hallo Gasthaus Rose, ich möchte gerne einen Tisch reservieren:",
+    "",
+    `Name: ${$("#f-name").value.trim()}`,
+    `Datum: ${datum}`,
+    `Uhrzeit: ${timeSelect.value} Uhr`,
+    `Personen: ${pers.value}`,
+  ];
+  const note = $("#f-msg").value.trim();
+  if (note) lines.push(`Anmerkung: ${note}`);
+  const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join("\n"))}`;
+  msgEl.textContent = "WhatsApp wird geöffnet … Bitte die Nachricht dort noch absenden.";
+  window.open(url, "_blank", "noopener");
 });
 
 $("#year").textContent = new Date().getFullYear();
